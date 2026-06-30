@@ -1,16 +1,33 @@
-## Hi there 👋
+<h1 align='center'>
+  Santiago Dedich
+</h1>
 
-<!--
-**Santi3226/Santi3226** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align='center'>
+  Estudiante de Ingenieria en Sistemas, Development en Renaiss
+</p>
 
-Here are some ideas to get you started:
+<p align='center'>
+  <a href="mailto:santidedich3226@gmail.com"><img alt="Sponsor" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  &nbsp;
+  </p>
+<br />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+<p align='center'>
+  <a><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/></a>
+  &nbsp;
+  <a><img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/></a>
+   &nbsp;
+  <a><img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/></a>
+   &nbsp;
+  <a><img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue"/></a>
+  &nbsp;
+  <a><img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/></a>
+  &nbsp;
+  <a><img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/></a>
+  &nbsp;
+  <a><img src="https://img.shields.io/badge/Amazon_Web_Services-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white"/></a>
+</p>
+
+## Recursos
+<a href="https://drive.google.com/file/d/18tZNhmH8DsCAqYKHQ8mDodjD_yV57BCO/view?usp=sharing">Resume</a>
