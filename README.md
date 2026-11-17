@@ -7,7 +7,7 @@
 </p>
 
 <p align='center'>
-  <a href="mailto:santidedich3226@gmail.com"><img alt="Sponsor" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:santiagodedich@gmail.com"><img alt="Sponsor" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   &nbsp;
   </p>
 <br />
@@ -30,4 +30,4 @@
 </p>
 
 ## Recursos
-<a href="https://drive.google.com/file/d/18tZNhmH8DsCAqYKHQ8mDodjD_yV57BCO/view?usp=sharing">Resume</a>
+<a href="https://drive.google.com/file/d/1ts7AclZG8SgTQOLTnBuN3k5RGflJToDf/view?usp=drive_link">Resume</a>
